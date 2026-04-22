@@ -1,0 +1,7 @@
+test/run_tests
+.ycm_extra_conf.py
+.clang-format
+tags
+cmdline.c
+cmdline.h
+minimize

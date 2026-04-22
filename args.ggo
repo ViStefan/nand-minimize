@@ -1,0 +1,11 @@
+package "minimize"
+version "1.0.0"
+purpose "this if for me"
+usage "minimize ./test"
+description "this is minimization program description"
+versiontext "uperversion"
+
+args "options yes"
+
+option "extract" e "FILES" int required
+option "flag" f "TIMES" flag on
